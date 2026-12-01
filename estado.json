@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T06:16:58-06:00",
+ "actualizado": "2026-12-01T08:13:55-06:00",
  "bots": [
   {
    "id": "ted",
@@ -19,15 +19,15 @@
    "id": "mateo",
    "nombre": "Mateo",
    "area": "Dirección Tinta Rosa",
-   "estado": "pausa",
-   "frase": "Descansando"
+   "estado": "trabajando",
+   "frase": "Trabajando"
   },
   {
    "id": "julian",
    "nombre": "Julián",
    "area": "Jurídico",
-   "estado": "pausa",
-   "frase": "Descansando"
+   "estado": "trabajando",
+   "frase": "Trabajando"
   },
   {
    "id": "ines",
