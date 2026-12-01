@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T21:01:07-06:00",
+ "actualizado": "2026-12-01T06:16:58-06:00",
  "bots": [
   {
    "id": "ted",
@@ -19,8 +19,8 @@
    "id": "mateo",
    "nombre": "Mateo",
    "area": "Dirección Tinta Rosa",
-   "estado": "trabajando",
-   "frase": "Trabajando"
+   "estado": "pausa",
+   "frase": "Descansando"
   },
   {
    "id": "julian",
@@ -33,8 +33,8 @@
    "id": "ines",
    "nombre": "Inés",
    "area": "Finanzas",
-   "estado": "trabajando",
-   "frase": "Trabajando"
+   "estado": "pausa",
+   "frase": "Descansando"
   },
   {
    "id": "vale",
@@ -89,8 +89,8 @@
    "id": "tr-editor",
    "nombre": "Naim",
    "area": "Tinta Rosa · edición",
-   "estado": "trabajando",
-   "frase": "Trabajando"
+   "estado": "pausa",
+   "frase": "Descansando"
   },
   {
    "id": "tr-cm",
@@ -115,12 +115,12 @@
   }
  ],
  "racha": {
-  "dias": 27,
+  "dias": 28,
   "hoy_cero": true
  },
  "salud": {
-  "latido": "2026-11-30T20:55:00-06:00",
-  "mando": "2026-11-30T20:13:35-06:00",
+  "latido": "2026-12-01T06:16:58-06:00",
+  "mando": "2026-12-01T06:16:34-06:00",
   "avisos_telegram": true,
   "avisos_canal": "telegram",
   "avisos_config": true,
