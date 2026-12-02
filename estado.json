@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-02T00:22:15-06:00",
+ "actualizado": "2026-12-02T00:28:22-06:00",
  "bots": [
   {
    "id": "ted",
    "nombre": "Ted",
    "area": "Asistente personal",
-   "estado": "trabajando",
-   "frase": "Trabajando"
+   "estado": "pausa",
+   "frase": "Descansando"
   },
   {
    "id": "tadeo",
@@ -26,8 +26,8 @@
    "id": "julian",
    "nombre": "Julián",
    "area": "Jurídico",
-   "estado": "trabajando",
-   "frase": "Trabajando"
+   "estado": "pausa",
+   "frase": "Descansando"
   },
   {
    "id": "ines",
@@ -110,8 +110,8 @@
    "id": "luca",
    "nombre": "Luca",
    "area": "Proyectos",
-   "estado": "trabajando",
-   "frase": "Trabajando"
+   "estado": "pausa",
+   "frase": "Descansando"
   }
  ],
  "racha": {
