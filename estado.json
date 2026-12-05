@@ -119,8 +119,8 @@
   "hoy_cero": true
  },
  "salud": {
-  "latido": "2026-12-04T18:00:24-06:00",
-  "mando": "2026-12-04T06:20:16-06:00",
+  "latido": "2026-12-04T20:14:24-06:00",
+  "mando": "2026-12-04T20:14:05-06:00",
   "avisos_telegram": true,
   "avisos_canal": "telegram",
   "avisos_config": true,
