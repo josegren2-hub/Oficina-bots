@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T13:50:44-06:00",
+ "actualizado": "2026-12-07T14:14:02-06:00",
  "bots": [
   {
    "id": "ted",
@@ -26,8 +26,8 @@
    "id": "julian",
    "nombre": "Julián",
    "area": "Jurídico",
-   "estado": "trabajando",
-   "frase": "Trabajando"
+   "estado": "pausa",
+   "frase": "Descansando"
   },
   {
    "id": "ines",
