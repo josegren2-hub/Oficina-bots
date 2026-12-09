@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T00:08:03-06:00",
+ "actualizado": "2026-12-09T00:10:07-06:00",
  "bots": [
   {
    "id": "ted",
@@ -47,8 +47,8 @@
    "id": "rulo",
    "nombre": "Rulo",
    "area": "Podcast",
-   "estado": "pausa",
-   "frase": "Descansando"
+   "estado": "trabajando",
+   "frase": "Trabajando"
   },
   {
    "id": "emiliano",
@@ -82,8 +82,8 @@
    "id": "ceo",
    "nombre": "Tommy",
    "area": "Estrategia",
-   "estado": "pausa",
-   "frase": "Descansando"
+   "estado": "trabajando",
+   "frase": "Trabajando"
   },
   {
    "id": "tr-editor",
@@ -110,8 +110,8 @@
    "id": "luca",
    "nombre": "Luca",
    "area": "Proyectos",
-   "estado": "pausa",
-   "frase": "Descansando"
+   "estado": "trabajando",
+   "frase": "Trabajando"
   }
  ],
  "racha": {
