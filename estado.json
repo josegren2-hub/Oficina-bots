@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T23:31:53-06:00",
+ "actualizado": "2026-12-11T06:19:22-06:00",
  "bots": [
   {
    "id": "ted",
@@ -26,8 +26,8 @@
    "id": "julian",
    "nombre": "Julián",
    "area": "Jurídico",
-   "estado": "trabajando",
-   "frase": "Trabajando"
+   "estado": "pausa",
+   "frase": "Descansando"
   },
   {
    "id": "ines",
@@ -115,12 +115,12 @@
   }
  ],
  "racha": {
-  "dias": 37,
+  "dias": 38,
   "hoy_cero": true
  },
  "salud": {
-  "latido": "2026-12-10T23:27:49-06:00",
-  "mando": "2026-12-10T06:21:02-06:00",
+  "latido": "2026-12-11T06:19:21-06:00",
+  "mando": "2026-12-11T06:18:20-06:00",
   "avisos_telegram": true,
   "avisos_canal": "telegram",
   "avisos_config": true,
