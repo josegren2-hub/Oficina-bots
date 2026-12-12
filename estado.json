@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T23:30:15-06:00",
+ "actualizado": "2026-12-11T23:32:19-06:00",
  "bots": [
   {
    "id": "ted",
@@ -47,8 +47,8 @@
    "id": "rulo",
    "nombre": "Rulo",
    "area": "Podcast",
-   "estado": "trabajando",
-   "frase": "Trabajando"
+   "estado": "pausa",
+   "frase": "Descansando"
   },
   {
    "id": "emiliano",
@@ -82,8 +82,8 @@
    "id": "ceo",
    "nombre": "Tommy",
    "area": "Estrategia",
-   "estado": "trabajando",
-   "frase": "Trabajando"
+   "estado": "pausa",
+   "frase": "Descansando"
   },
   {
    "id": "tr-editor",
