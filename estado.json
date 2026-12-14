@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T01:30:55-06:00",
+ "actualizado": "2026-12-14T01:32:58-06:00",
  "bots": [
   {
    "id": "ted",
@@ -40,15 +40,15 @@
    "id": "vale",
    "nombre": "Valery",
    "area": "Redes personales",
-   "estado": "pausa",
-   "frase": "Descansando"
+   "estado": "trabajando",
+   "frase": "Trabajando"
   },
   {
    "id": "rulo",
    "nombre": "Rulo",
    "area": "Podcast",
-   "estado": "pausa",
-   "frase": "Descansando"
+   "estado": "trabajando",
+   "frase": "Trabajando"
   },
   {
    "id": "emiliano",
@@ -61,8 +61,8 @@
    "id": "luna",
    "nombre": "Luna",
    "area": "Asistente",
-   "estado": "pausa",
-   "frase": "Descansando"
+   "estado": "trabajando",
+   "frase": "Trabajando"
   },
   {
    "id": "libro",
