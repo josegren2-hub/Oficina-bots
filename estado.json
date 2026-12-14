@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T00:41:03-06:00",
+ "actualizado": "2026-12-14T01:12:04-06:00",
  "bots": [
   {
    "id": "ted",
@@ -96,8 +96,8 @@
    "id": "tr-cm",
    "nombre": "Dany",
    "area": "Tinta Rosa · redes",
-   "estado": "pausa",
-   "frase": "Descansando"
+   "estado": "trabajando",
+   "frase": "Trabajando"
   },
   {
    "id": "director",
