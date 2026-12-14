@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T20:22:17-06:00",
+ "actualizado": "2026-12-14T00:22:41-06:00",
  "bots": [
   {
    "id": "ted",
@@ -82,8 +82,8 @@
    "id": "ceo",
    "nombre": "Tommy",
    "area": "Estrategia",
-   "estado": "pausa",
-   "frase": "Descansando"
+   "estado": "trabajando",
+   "frase": "Trabajando"
   },
   {
    "id": "tr-editor",
@@ -115,11 +115,11 @@
   }
  ],
  "racha": {
-  "dias": 40,
+  "dias": 41,
   "hoy_cero": true
  },
  "salud": {
-  "latido": "2026-12-13T20:40:07-06:00",
+  "latido": "2026-12-14T00:22:41-06:00",
   "mando": "2026-12-13T06:16:38-06:00",
   "avisos_telegram": true,
   "avisos_canal": "telegram",
