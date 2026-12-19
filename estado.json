@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T06:08:58-06:00",
+ "actualizado": "2026-12-19T06:19:07-06:00",
  "bots": [
   {
    "id": "ted",
@@ -75,15 +75,15 @@
    "id": "apps",
    "nombre": "Charly",
    "area": "Desarrollo móvil",
-   "estado": "pausa",
-   "frase": "Descansando"
+   "estado": "trabajando",
+   "frase": "Trabajando"
   },
   {
    "id": "ceo",
    "nombre": "Tommy",
    "area": "Estrategia",
-   "estado": "pausa",
-   "frase": "Descansando"
+   "estado": "trabajando",
+   "frase": "Trabajando"
   },
   {
    "id": "tr-editor",
