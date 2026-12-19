@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T06:57:47-06:00",
+ "actualizado": "2026-12-19T07:07:58-06:00",
  "bots": [
   {
    "id": "ted",
@@ -103,8 +103,8 @@
    "id": "director",
    "nombre": "Joss",
    "area": "Video",
-   "estado": "trabajando",
-   "frase": "Trabajando"
+   "estado": "pausa",
+   "frase": "Descansando"
   },
   {
    "id": "luca",
