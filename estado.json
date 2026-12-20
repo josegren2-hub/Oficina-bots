@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T11:42:54-06:00",
+ "actualizado": "2026-12-20T11:53:05-06:00",
  "bots": [
   {
    "id": "ted",
@@ -89,8 +89,8 @@
    "id": "tr-editor",
    "nombre": "Naim",
    "area": "Tinta Rosa · edición",
-   "estado": "trabajando",
-   "frase": "Trabajando"
+   "estado": "pausa",
+   "frase": "Descansando"
   },
   {
    "id": "tr-cm",
