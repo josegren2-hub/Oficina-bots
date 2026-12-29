@@ -115,11 +115,11 @@
   }
  ],
  "racha": {
-  "dias": 55,
+  "dias": 56,
   "hoy_cero": true
  },
  "salud": {
-  "latido": "2026-12-28T23:50:25-06:00",
+  "latido": "2026-12-29T00:00:39-06:00",
   "mando": "2026-12-28T20:13:59-06:00",
   "avisos_telegram": true,
   "avisos_canal": "telegram",
