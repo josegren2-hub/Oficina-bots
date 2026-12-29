@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T09:05:28-06:00",
+ "actualizado": "2026-12-29T09:27:12-06:00",
  "bots": [
   {
    "id": "ted",
@@ -54,8 +54,8 @@
    "id": "emiliano",
    "nombre": "Emiliano",
    "area": "Entrenamiento",
-   "estado": "pausa",
-   "frase": "Descansando"
+   "estado": "trabajando",
+   "frase": "Trabajando"
   },
   {
    "id": "luna",
