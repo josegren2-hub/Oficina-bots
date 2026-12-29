@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T05:02:10-06:00",
+ "actualizado": "2026-12-29T06:22:14-06:00",
  "bots": [
   {
    "id": "ted",
@@ -68,8 +68,8 @@
    "id": "libro",
    "nombre": "Rodrigo",
    "area": "Redacción y edición",
-   "estado": "pausa",
-   "frase": "Descansando"
+   "estado": "trabajando",
+   "frase": "Trabajando"
   },
   {
    "id": "apps",
@@ -119,8 +119,8 @@
   "hoy_cero": true
  },
  "salud": {
-  "latido": "2026-12-29T06:10:40-06:00",
-  "mando": "2026-12-28T20:13:59-06:00",
+  "latido": "2026-12-29T06:22:14-06:00",
+  "mando": "2026-12-29T06:21:31-06:00",
   "avisos_telegram": true,
   "avisos_canal": "telegram",
   "avisos_config": true,
